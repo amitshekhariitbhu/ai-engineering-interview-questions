@@ -878,6 +878,8 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
   - Answer: [How do pronunciation dictionaries fix how TTS says names and brands?](https://outcomeschool.com/blog/pronunciation-dictionaries-for-tts)
 - How do you control the emotion, speed, and speaking style of a TTS voice?
   - Answer: [How does a TTS model control emotion, speed, and style from a text prompt?](https://outcomeschool.com/blog/tts-emotion-and-style-control)
+- How do you fine-tune a TTS model on a custom voice, and when would you use zero-shot voice cloning instead?
+  - Answer: [How do you fine-tune a TTS model on a new voice?](https://outcomeschool.com/blog/tts-voice-fine-tuning)
 - How do you improve ASR accuracy on domain-specific words like product names, medicine names, and people's names?
   - Answer: [How does keyword boosting help ASR recognize domain words?](https://outcomeschool.com/blog/keyword-boosting-in-asr) and [How does contextual biasing teach ASR to recognize rare words?](https://outcomeschool.com/blog/contextual-biasing-in-asr)
 - How do you make a voice agent work well with different accents and noisy environments?
