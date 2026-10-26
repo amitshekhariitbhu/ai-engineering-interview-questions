@@ -534,6 +534,8 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
   - Answer: [How does Approximate Nearest Neighbor (ANN) search work?](https://outcomeschool.com/blog/how-does-approximate-nearest-neighbor-ann-search-work)
 - How does HNSW work?
   - Answer: [How does HNSW work?](https://outcomeschool.com/blog/hierarchical-navigable-small-world-hnsw)
+- How does Product Quantization (PQ) work?
+  - Answer: [How does Product Quantization work?](https://outcomeschool.com/blog/product-quantization)
 - Compare HNSW, IVF, and flat indexes. How do you pick one, and what does recall@k cost in latency?
   - Answer: [How does Approximate Nearest Neighbor (ANN) search work?](https://outcomeschool.com/blog/how-does-approximate-nearest-neighbor-ann-search-work) and [How does HNSW work?](https://outcomeschool.com/blog/hierarchical-navigable-small-world-hnsw)
 - How does an Embedding Cache work?
@@ -545,6 +547,7 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
   - Answer: [Multimodal AI](https://outcomeschool.com/blog/multimodal-ai)
 - How do you index and query multi-tenant data in a vector database?
 - What is quantization of embeddings, and how does it reduce storage costs?
+  - Answer: [How does Product Quantization work?](https://outcomeschool.com/blog/product-quantization)
 - How do you benchmark and evaluate embedding model quality?
 - What is the role of metadata in vector databases?
   - Answer: [How does a Vector Database work?](https://outcomeschool.com/blog/how-does-a-vector-database-work)
@@ -555,6 +558,7 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
 - How do you fine-tune an embedding model for a specific domain?
   - Answer: [What is Contrastive Learning?](https://outcomeschool.com/blog/contrastive-learning)
 - Your vector database for RAG is consuming too much memory. How do you reduce it?
+  - Answer: [How does Product Quantization work?](https://outcomeschool.com/blog/product-quantization)
 - Your vector database cannot scale to millions of embeddings. How do you fix the bottleneck?
   - Answer: [How does Approximate Nearest Neighbor (ANN) search work?](https://outcomeschool.com/blog/how-does-approximate-nearest-neighbor-ann-search-work)
 - Your new embedding model has different dimensions from the existing vectors in production. How do you handle the mismatch?
