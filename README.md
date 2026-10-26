@@ -491,6 +491,7 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
   - Answer: [LoRA - Low-Rank Adaptation of LLMs](https://outcomeschool.com/blog/lora-low-rank-adaptation-of-llms)
 - Do the GPU memory math for full fine-tuning a 7B model in bf16 with Adam. Now with LoRA and QLoRA.
 - How do you fine-tune a model for a specific domain (legal, medical, finance)?
+  - Answer: [How does domain adaptation work?](https://outcomeschool.com/blog/domain-adaptation)
 - What is continual pre-training, and when would you use it?
 - How do you merge multiple LoRA adapters?
   - Answer: [LoRA - Low-Rank Adaptation of LLMs](https://outcomeschool.com/blog/lora-low-rank-adaptation-of-llms)
