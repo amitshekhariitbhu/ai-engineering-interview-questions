@@ -382,6 +382,8 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
   - Answer: Explained in this video: [AI Engineering Explained: LLM, RAG, MCP, Agent, Fine-Tuning, Quantization](https://www.youtube.com/watch?v=lnfWvX66FUk) and [What is MCP (Model Context Protocol)?](https://outcomeschool.com/blog/what-is-mcp-model-context-protocol)
 - How does MCP differ from traditional function calling?
   - Answer: [What is MCP (Model Context Protocol)?](https://outcomeschool.com/blog/what-is-mcp-model-context-protocol) and [How does Function Calling work in LLMs?](https://outcomeschool.com/blog/how-does-function-calling-work-in-llms)
+- What is the A2A (Agent-to-Agent) Protocol, and how is it different from MCP?
+  - Answer: [How does the Agent-to-Agent (A2A) Protocol work?](https://outcomeschool.com/blog/agent-to-agent-protocol-a2a)
 - What are AI SubAgents?
   - Answer: [AI SubAgents](https://outcomeschool.com/blog/ai-subagents)
 - What are the different types of agent memory (short-term, long-term, episodic)?
