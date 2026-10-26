@@ -904,6 +904,7 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
 - What are the latency and cost considerations for multi-modal AI in production?
 - How do you handle multi-modal content moderation?
 - What is text-to-video generation, and what are the current state-of-the-art approaches?
+  - Answer: [How does text-to-video generation work?](https://outcomeschool.com/blog/text-to-video-generation)
 - Explain Multimodal Fusion Techniques: Early Fusion vs Late Fusion.
 - Your vision-language model generates factually incorrect image descriptions. How do you fix it?
 - Your VLM answers single-image questions but fails on multi-page documents. How do you fix it?
