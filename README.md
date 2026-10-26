@@ -311,7 +311,7 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
 - What is the "lost in the middle" problem in RAG systems?
   - Answer: [The Lost in the Middle Problem in LLMs](https://outcomeschool.com/blog/lost-in-the-middle-problem-in-llms)
 - How do you evaluate a RAG system? Explain faithfulness, relevance, and context precision/recall.
-  - Answer: [LLM Evaluation](https://outcomeschool.com/blog/llm-evaluation)
+  - Answer: [LLM Evaluation](https://outcomeschool.com/blog/llm-evaluation) and [How do you evaluate a RAG system?](https://outcomeschool.com/blog/rag-evaluation)
 - Explain Self-RAG. How does the model decide when to retrieve?
   - Answer: [Agentic RAG](https://outcomeschool.com/blog/agentic-rag)
 - What is GraphRAG, and when would you use it over traditional RAG?
@@ -739,7 +739,7 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
   - Answer: [LLM Evaluation](https://outcomeschool.com/blog/llm-evaluation)
 - Your new model version scores higher on every benchmark, but users say it got worse. Why does this happen, and how do you find the problem?
 - How do you evaluate a RAG system end-to-end?
-  - Answer: [LLM Evaluation](https://outcomeschool.com/blog/llm-evaluation)
+  - Answer: [LLM Evaluation](https://outcomeschool.com/blog/llm-evaluation) and [How do you evaluate a RAG system?](https://outcomeschool.com/blog/rag-evaluation)
 - How do you evaluate the quality of AI agents?
   - Answer: [AI Agent Evaluation](https://outcomeschool.com/blog/ai-agent-evaluation)
 - How would you evaluate an autonomous coding agent? Why can SWE-bench pass rates be misleading?
