@@ -825,6 +825,8 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
   - Answer: [Multimodal AI](https://outcomeschool.com/blog/multimodal-ai)
 - How do vision-language models process images?
   - Answer: [Multimodal AI](https://outcomeschool.com/blog/multimodal-ai) and [How does a Vision-Language Model (VLM) work?](https://outcomeschool.com/blog/vision-language-model-vlm)
+- How do LLMs process audio or speech input?
+  - Answer: [How does an LLM learn to understand speech with an audio encoder and adapter?](https://outcomeschool.com/blog/audio-encoder-and-adapter)
 - How do Image Embeddings work?
   - Answer: [How do Image Embeddings work?](https://outcomeschool.com/blog/how-do-image-embeddings-work)
 - How does CLIP work, and why is it important for multi-modal AI?
