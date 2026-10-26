@@ -782,7 +782,7 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
 - How do you implement input and output guardrails for AI systems?
   - Answer: [How do LLM guardrails work?](https://outcomeschool.com/blog/how-do-llm-guardrails-work)
 - What is AI alignment, and why is it important?
-  - Answer: [Decoding InstructGPT](https://outcomeschool.com/blog/decoding-instructgpt) and [Reinforcement Learning from Human Feedback (RLHF)](https://outcomeschool.com/blog/reinforcement-learning-from-human-feedback-rlhf)
+  - Answer: [Decoding InstructGPT](https://outcomeschool.com/blog/decoding-instructgpt) and [Reinforcement Learning from Human Feedback (RLHF)](https://outcomeschool.com/blog/reinforcement-learning-from-human-feedback-rlhf) and [What is AI alignment?](https://outcomeschool.com/blog/ai-alignment)
 - How do you detect and mitigate bias in AI systems?
 - What are the key data privacy considerations (GDPR, CCPA) when building AI applications?
 - How do you handle PII in LLM inputs and outputs?
