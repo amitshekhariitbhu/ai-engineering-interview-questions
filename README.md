@@ -971,6 +971,8 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
   - Answer: [EAGLE - Feature-Level Speculative Decoding](https://outcomeschool.com/blog/decoding-eagle)
 - What is N-gram Speculation in LLMs, and how does it speed up generation?
   - Answer: [N-gram Speculation in LLMs](https://outcomeschool.com/blog/n-gram-speculation-in-llms)
+- What is Multi-Token Prediction (MTP), and how does it speed up inference?
+  - Answer: [Multi-Token Prediction (MTP)](https://outcomeschool.com/blog/multi-token-prediction-mtp)
 - What is KV cache, and how do you manage memory for it?
   - Answer: [What is KV Cache in LLMs?](https://outcomeschool.com/blog/kv-cache-in-llms)
 - What is Paged Attention?
