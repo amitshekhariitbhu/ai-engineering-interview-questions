@@ -866,7 +866,7 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
 - How do you make a TTS model pronounce names, brands, and acronyms correctly?
   - Answer: [How do pronunciation dictionaries fix how TTS says names and brands?](https://outcomeschool.com/blog/pronunciation-dictionaries-for-tts)
 - How do you improve ASR accuracy on domain-specific words like product names, medicine names, and people's names?
-  - Answer: [How does keyword boosting help ASR recognize domain words?](https://outcomeschool.com/blog/keyword-boosting-in-asr)
+  - Answer: [How does keyword boosting help ASR recognize domain words?](https://outcomeschool.com/blog/keyword-boosting-in-asr) and [How does contextual biasing teach ASR to recognize rare words?](https://outcomeschool.com/blog/contextual-biasing-in-asr)
 - How do you make a voice agent work well with different accents and noisy environments?
   - Answer: [How does a voice agent handle accents and noisy environments?](https://outcomeschool.com/blog/accents-and-noise-in-voice-agents)
 - How do you handle a user who switches languages in the middle of a call in a voice agent?
