@@ -972,6 +972,8 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
   - Answer: [How does distributed training work?](https://outcomeschool.com/blog/distributed-training)
 - What is mixed precision training, and why is it used?
   - Answer: [How does Mixed Precision Training work?](https://outcomeschool.com/blog/mixed-precision-training)
+- What is gradient checkpointing, and how does it trade compute for memory?
+  - Answer: [How does Gradient Checkpointing trade compute for memory?](https://outcomeschool.com/blog/gradient-checkpointing)
 - How does continuous batching improve LLM inference throughput?
   - Answer: [Continuous Batching in LLMs](https://outcomeschool.com/blog/continuous-batching-in-llms)
 - What is speculative decoding, and how does it speed up inference?
