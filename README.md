@@ -239,6 +239,7 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
 - What is chain-of-thought (CoT) prompting, and when should you use it?
   - Answer: [How does Chain-of-Thought (CoT) Prompting work?](https://outcomeschool.com/blog/how-does-chain-of-thought-prompting-work)
 - Explain self-consistency prompting and how it improves reasoning.
+  - Answer: [How does Self-Consistency Prompting work?](https://outcomeschool.com/blog/self-consistency-prompting)
 - What is tree-of-thought prompting?
   - Answer: [How does Tree of Thoughts work?](https://outcomeschool.com/blog/how-does-tree-of-thoughts-work)
 - What is ReAct (Reasoning + Acting) prompting, and how does it work?
