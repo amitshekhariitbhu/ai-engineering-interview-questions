@@ -649,6 +649,7 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
   - Answer: [Prefill-Decode Disaggregation in LLM Inference](https://outcomeschool.com/blog/prefill-decode-disaggregation)
 - Explain the AI product lifecycle from ideation to production.
 - What is LLMOps, and how does it differ from traditional MLOps?
+  - Answer: [How do LLMOps and MLOps differ?](https://outcomeschool.com/blog/llmops-vs-mlops)
 - How do you serve LLMs in production?
   - Answer: [How does vLLM work?](https://outcomeschool.com/blog/how-does-vllm-work), [LLM Inference Optimization](https://outcomeschool.com/blog/llm-inference-optimization) and [How does Model Serving work?](https://outcomeschool.com/blog/model-serving)
 - What is model quantization?
