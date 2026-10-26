@@ -233,6 +233,8 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
   - Answer: [How Does LLM Watermarking Work?](https://outcomeschool.com/blog/how-does-llm-watermarking-work)
 - How do RNNs and Transformers differ?
   - Answer: [How do RNNs and Transformers differ?](https://outcomeschool.com/blog/how-do-rnns-and-transformers-differ)
+- What is model collapse, and why does training on AI-generated data cause it?
+  - Answer: [How does Model Collapse work?](https://outcomeschool.com/blog/model-collapse)
 
 ### Prompt Engineering
 
