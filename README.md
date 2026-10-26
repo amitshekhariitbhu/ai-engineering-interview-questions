@@ -884,6 +884,8 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
   - Answer: [How do you fine-tune a TTS model on a new voice?](https://outcomeschool.com/blog/tts-voice-fine-tuning)
 - How do you improve ASR accuracy on domain-specific words like product names, medicine names, and people's names?
   - Answer: [How does keyword boosting help ASR recognize domain words?](https://outcomeschool.com/blog/keyword-boosting-in-asr) and [How does contextual biasing teach ASR to recognize rare words?](https://outcomeschool.com/blog/contextual-biasing-in-asr)
+- How do you fine-tune an ASR model like Whisper on a new domain or accent?
+  - Answer: [How do you fine-tune an ASR model on a new domain or accent?](https://outcomeschool.com/blog/asr-fine-tuning)
 - How do you make a voice agent work well with different accents and noisy environments?
   - Answer: [How does a voice agent handle accents and noisy environments?](https://outcomeschool.com/blog/accents-and-noise-in-voice-agents)
 - How do you handle a user who switches languages in the middle of a call in a voice agent?
