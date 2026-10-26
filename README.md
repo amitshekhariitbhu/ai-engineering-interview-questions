@@ -841,6 +841,8 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
 - What is text-to-speech (TTS), and what models are used for it?
   - Answer: [How does a TTS model start speaking before the full sentence arrives?](https://outcomeschool.com/blog/streaming-tts)
 - How does speech-to-text (Whisper) work?
+- How do you make a Transformer-based ASR model work in streaming mode?
+  - Answer: [How does chunked attention make a speech encoder stream?](https://outcomeschool.com/blog/chunked-attention-in-speech-encoders)
 - Budget the end-to-end latency for a real-time voice agent (VAD, ASR, LLM, TTS, network). Where does the time go?
   - Answer: [Design a Real-Time Voice AI Agent](https://outcomeschool.com/blog/design-a-real-time-voice-ai-agent), [How do you build a latency budget for a voice AI agent?](https://outcomeschool.com/blog/voice-agent-latency-budget), [How does the voice-to-voice latency of a voice agent get measured?](https://outcomeschool.com/blog/voice-to-voice-latency) and [Why does the time-to-first-audio matter more than total response time?](https://outcomeschool.com/blog/time-to-first-audio)
 - What is turn-taking in a voice AI agent, and how does it detect when the user has finished speaking?
