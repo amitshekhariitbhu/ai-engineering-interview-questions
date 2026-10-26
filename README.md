@@ -777,6 +777,7 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
   - Answer: [What is Explainable AI?](https://outcomeschool.com/blog/explainable-ai-xai)
 - What is the difference between interpretability and explainability?
 - What is mechanistic interpretability, and why do AI labs invest in it?
+  - Answer: [How does Mechanistic Interpretability work?](https://outcomeschool.com/blog/mechanistic-interpretability)
 - How do you build trust with users in AI-powered applications?
 - What are adversarial attacks on AI systems, and how do you defend against them?
 - What is data poisoning, and how can it affect AI models?
