@@ -494,6 +494,8 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
 - What is continual pre-training, and when would you use it?
 - How do you merge multiple LoRA adapters?
   - Answer: [LoRA - Low-Rank Adaptation of LLMs](https://outcomeschool.com/blog/lora-low-rank-adaptation-of-llms)
+- What is model merging, and how do methods like SLERP, TIES, and DARE work?
+  - Answer: [How does Model Merging work?](https://outcomeschool.com/blog/model-merging)
 - What is the difference between SFT (Supervised Fine-Tuning) and alignment training?
   - Answer: [Decoding InstructGPT](https://outcomeschool.com/blog/decoding-instructgpt)
 - What is RLAIF (RL from AI Feedback), and how does it differ from RLHF?
