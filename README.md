@@ -882,6 +882,8 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
   - Answer: [How does a TTS model control emotion, speed, and style from a text prompt?](https://outcomeschool.com/blog/tts-emotion-and-style-control)
 - How do you fine-tune a TTS model on a custom voice, and when would you use zero-shot voice cloning instead?
   - Answer: [How do you fine-tune a TTS model on a new voice?](https://outcomeschool.com/blog/tts-voice-fine-tuning)
+- How do you reduce hallucinations like skipped words, repeated words, and strange sounds in a TTS model?
+  - Answer: [How does preference optimization (DPO) fix TTS mistakes?](https://outcomeschool.com/blog/dpo-for-tts)
 - How do you improve ASR accuracy on domain-specific words like product names, medicine names, and people's names?
   - Answer: [How does keyword boosting help ASR recognize domain words?](https://outcomeschool.com/blog/keyword-boosting-in-asr) and [How does contextual biasing teach ASR to recognize rare words?](https://outcomeschool.com/blog/contextual-biasing-in-asr)
 - How do you fine-tune an ASR model like Whisper on a new domain or accent?
