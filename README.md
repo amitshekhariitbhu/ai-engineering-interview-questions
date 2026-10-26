@@ -882,6 +882,8 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
   - Answer: [How does voicemail and answering machine detection work?](https://outcomeschool.com/blog/answering-machine-detection)
 - How do you evaluate a voice AI agent? What metrics do you track?
   - Answer: [How do you evaluate a voice AI agent?](https://outcomeschool.com/blog/voice-agent-evaluation) and [What metrics matter for a production voice agent?](https://outcomeschool.com/blog/voice-agent-metrics)
+- How do you implement guardrails in a real-time voice agent without adding latency?
+  - Answer: [How do guardrails keep a voice agent safe on live calls?](https://outcomeschool.com/blog/voice-agent-guardrails)
 - What is multi-modal RAG, and how does it differ from text-only RAG?
 - How do you build a system that processes both images and text?
   - Answer: [Multimodal AI](https://outcomeschool.com/blog/multimodal-ai)
