@@ -497,6 +497,7 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
 - How do you evaluate a fine-tuned model's performance?
   - Answer: [LLM Evaluation](https://outcomeschool.com/blog/llm-evaluation)
 - What is synthetic data generation, and how do you use it for fine-tuning?
+  - Answer: [How does Synthetic Data train LLMs?](https://outcomeschool.com/blog/synthetic-data-for-llms)
 - What are the key hyperparameters for fine-tuning (learning rate, epochs, batch size, LoRA rank)?
   - Answer: [LoRA - Low-Rank Adaptation of LLMs](https://outcomeschool.com/blog/lora-low-rank-adaptation-of-llms)
 - Do the GPU memory math for full fine-tuning a 7B model in bf16 with Adam. Now with LoRA and QLoRA.
