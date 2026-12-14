@@ -803,6 +803,8 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
 - What is the difference between interpretability and explainability?
 - What is mechanistic interpretability, and why do AI labs invest in it?
   - Answer: [How does Mechanistic Interpretability work?](https://outcomeschool.com/blog/mechanistic-interpretability)
+- What are sparse autoencoders (SAEs), and how do they help us interpret LLMs?
+  - Answer: [What are Sparse Autoencoders (SAEs)? How They Find Features Inside LLMs](https://outcomeschool.com/blog/sparse-autoencoder-sae)
 - How do you build trust with users in AI-powered applications?
 - What are adversarial attacks on AI systems, and how do you defend against them?
 - What is data poisoning, and how can it affect AI models?
