@@ -860,7 +860,7 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
 - How do Image Embeddings work?
   - Answer: [How do Image Embeddings work?](https://outcomeschool.com/blog/how-do-image-embeddings-work)
 - How does CLIP work, and why is it important for multi-modal AI?
-  - Answer: [What is Contrastive Learning?](https://outcomeschool.com/blog/contrastive-learning) and [How do Image Embeddings work?](https://outcomeschool.com/blog/how-do-image-embeddings-work)
+  - Answer: [How does CLIP work? Connecting Images and Text](https://outcomeschool.com/blog/contrastive-language-image-pretraining-clip), [What is Contrastive Learning?](https://outcomeschool.com/blog/contrastive-learning), and [How do Image Embeddings work?](https://outcomeschool.com/blog/how-do-image-embeddings-work)
 - What are the key architectures for multi-modal models?
   - Answer: [Multimodal AI](https://outcomeschool.com/blog/multimodal-ai)
 - How does image generation work with diffusion models (Stable Diffusion, DALL-E, Flux)?
