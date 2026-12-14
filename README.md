@@ -174,6 +174,8 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
   - Answer: [How does Mamba work?](https://outcomeschool.com/blog/mamba)
 - How does Rotary Position Embedding (RoPE) work, and why is it preferred over learned positional embeddings?
   - Answer: [Math Behind RoPE (Rotary Position Embedding)](https://outcomeschool.com/blog/math-behind-rope-rotary-position-embedding)
+- How do LLMs extend their context window beyond the trained length (Position Interpolation, YaRN)?
+  - Answer: [How do LLMs extend their Context Window? Position Interpolation and YaRN Explained](https://outcomeschool.com/blog/context-window-extension)
 - Explain Layer Normalization
   - Answer: [Batch Normalization vs Layer Normalization](https://outcomeschool.com/blog/batch-normalization-vs-layer-normalization)
 - Explain RMSNorm (Root Mean Square Layer Normalization)
