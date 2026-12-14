@@ -210,6 +210,8 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
   - Answer: [Small Language Models (SLMs)](https://outcomeschool.com/blog/small-language-models-slms)
 - Large Reasoning Models (LRMs)
   - Answer: [Large Reasoning Models (LRMs)](https://outcomeschool.com/blog/large-reasoning-models)
+- What is test-time compute, and how does it make LLMs give better answers?
+  - Answer: [What is Test-Time Compute? How LLMs Think Longer to Get Better Answers](https://outcomeschool.com/blog/test-time-compute)
 - Jev and System One Models
   - Answer: [Jev and System One Models Explained](https://outcomeschool.com/blog/jev-and-system-one-models-explained)
 - What are Autoregressive Models?
