@@ -329,6 +329,7 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
 - Vectorless RAG
   - Answer: [Vectorless RAG](https://outcomeschool.com/blog/vectorless-rag)
 - How do you handle structured data (tables, SQL databases) in a RAG pipeline?
+  - Answer: [How does Text-to-SQL work with LLMs?](https://outcomeschool.com/blog/text-to-sql)
 - What are the common failure modes of RAG systems, and how do you debug them?
 - How do you handle document updates and maintain freshness in a RAG system?
 - How do you optimize RAG for latency in production?
@@ -612,6 +613,7 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
 - Design a fraud detection system powered by LLMs.
 - Design an AI-powered data extraction pipeline from unstructured documents.
 - Design a Text-to-SQL system over a data warehouse with thousands of tables.
+  - Answer: [How does Text-to-SQL work with LLMs?](https://outcomeschool.com/blog/text-to-sql)
 - Design a personalized learning assistant.
 - Design an AI system for automated code migration.
 - Design an AI-powered legal document review system.
