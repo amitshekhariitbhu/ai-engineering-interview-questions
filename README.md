@@ -336,7 +336,7 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
 - What is the role of metadata filtering in RAG systems?
   - Answer: [How does a Vector Database work?](https://outcomeschool.com/blog/how-does-a-vector-database-work)
 - Compare RAG vs fine-tuning. When would you use each?
-  - Answer: Explained in this video: [AI Engineering Explained: LLM, RAG, MCP, Agent, Fine-Tuning, Quantization](https://www.youtube.com/watch?v=lnfWvX66FUk)
+  - Answer: Explained in this video: [AI Engineering Explained: LLM, RAG, MCP, Agent, Fine-Tuning, Quantization](https://www.youtube.com/watch?v=lnfWvX66FUk) and [RAG vs Fine-Tuning](https://outcomeschool.com/blog/rag-vs-fine-tuning)
 - Long context windows keep getting cheaper. When should you use retrieval (RAG) vs putting everything in the context window?
   - Answer: [The Lost in the Middle Problem in LLMs](https://outcomeschool.com/blog/lost-in-the-middle-problem-in-llms)
 - What is query transformation in RAG (HyDE, query decomposition, step-back prompting)?
