@@ -368,6 +368,8 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
   - Answer: Explained in this video: [AI Engineering Explained: LLM, RAG, MCP, Agent, Fine-Tuning, Quantization](https://www.youtube.com/watch?v=lnfWvX66FUk), [AI Agent Explained](https://outcomeschool.com/blog/ai-agent) and [LLM vs AI Agent](https://outcomeschool.com/blog/llm-vs-ai-agent)
 - What is the difference between an AI agent and a chatbot?
   - Answer: [AI Agent vs Chatbot](https://outcomeschool.com/blog/ai-agent-vs-chatbot)
+- What is the difference between an AI agent and Agentic AI?
+  - Answer: [AI Agent vs Agentic AI](https://outcomeschool.com/blog/ai-agent-vs-agentic-ai)
 - What is Agentic AI, and how is it different from Generative AI?
   - Answer: [What is Agentic AI? Agentic AI vs Generative AI Explained](https://outcomeschool.com/blog/agentic-ai-vs-generative-ai)
 - AI Agent Memory
