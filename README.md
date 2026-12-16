@@ -555,7 +555,7 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
 - Explain cosine similarity, dot product, and Euclidean distance for vector search.
   - Answer: [How does a Vector Database work?](https://outcomeschool.com/blog/how-does-a-vector-database-work) and [How does Cosine Similarity work?](https://outcomeschool.com/blog/cosine-similarity)
 - What is a vector database, and how does it differ from a traditional database?
-  - Answer: [How does a Vector Database work?](https://outcomeschool.com/blog/how-does-a-vector-database-work)
+  - Answer: [How does a Vector Database work?](https://outcomeschool.com/blog/how-does-a-vector-database-work) and [Vector Database vs Relational Database](https://outcomeschool.com/blog/vector-database-vs-relational-database)
 - How does Approximate Nearest Neighbor (ANN) search work?
   - Answer: [How does Approximate Nearest Neighbor (ANN) search work?](https://outcomeschool.com/blog/how-does-approximate-nearest-neighbor-ann-search-work)
 - How does HNSW work?
