@@ -81,7 +81,7 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
 - What is a Large Language Model (LLM), and how does it work?
   - Answer: Explained in this video: [AI Engineering Explained: LLM, RAG, MCP, Agent, Fine-Tuning, Quantization](https://www.youtube.com/watch?v=lnfWvX66FUk) and [How does an LLM work?](https://outcomeschool.com/blog/large-language-model-llm)
 - Inside ChatGPT: What Happens After You Hit Enter?
-  - Answer: [Inside ChatGPT: What Happens After You Hit Enter](https://outcomeschool.substack.com/p/inside-chatgpt-what-happens-after)
+  - Answer: [Inside ChatGPT: What Happens After You Hit Enter](https://outcomeschool.substack.com/p/inside-chatgpt-what-happens-after) and [How does ChatGPT work in Simple Terms?](https://outcomeschool.com/blog/chatgpt)
 - What is the Transformer architecture and how does it work?
   - Answer: [Decoding Transformer Architecture](https://outcomeschool.com/blog/decoding-transformer-architecture)
 - What are the key components of the Transformer architecture?
