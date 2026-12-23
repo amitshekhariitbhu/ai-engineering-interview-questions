@@ -993,7 +993,7 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
 - How does an NPU work?
   - Answer: [How does an NPU work?](https://outcomeschool.com/blog/neural-processing-unit-npu)
 - Estimate the GPU memory needed to serve a 70B model (weights, KV cache, activations). Does it fit on a single 80 GB GPU?
-  - Answer: [How does an LLM use GPU memory?](https://outcomeschool.com/blog/llm-gpu-memory)
+  - Answer: [How does an LLM use GPU memory?](https://outcomeschool.com/blog/llm-gpu-memory) and [How Much GPU Memory Does a 70B Model Need?](https://outcomeschool.com/blog/gpu-memory-for-70b-model)
 - Do the roofline math: how many tokens/sec can one H100 produce for a 70B model at batch size 1?
 - What is model parallelism vs data parallelism in distributed training?
   - Answer: [How does distributed training work?](https://outcomeschool.com/blog/distributed-training)
