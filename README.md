@@ -55,7 +55,7 @@
 
 ## I teach at Outcome School
 
-- [AI and Machine Learning](https://outcomeschool.com/program/ai-and-machine-learning)
+- [AI Engineering and Machine Learning](https://outcomeschool.com/program/ai-and-machine-learning)
 
 ---
 
