@@ -142,7 +142,7 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
 - What is KV cache, and how does it speed up inference?
   - Answer: [What is KV Cache in LLMs?](https://outcomeschool.com/blog/kv-cache-in-llms)
 - Estimate the KV cache memory needed to serve a large model. How does it constrain batch size and context length?
-  - Answer: [KV Cache Compression](https://outcomeschool.com/blog/kv-cache-compression)
+  - Answer: [KV Cache Compression](https://outcomeschool.com/blog/kv-cache-compression) and [How Many Users Can One GPU Serve with vLLM?](https://outcomeschool.com/blog/vllm-concurrent-users)
 - KV Cache Compression
   - Answer: [KV Cache Compression](https://outcomeschool.com/blog/kv-cache-compression)
 - What is model distillation, and how is it used with LLMs?
