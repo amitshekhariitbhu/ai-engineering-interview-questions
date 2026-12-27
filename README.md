@@ -1032,6 +1032,7 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
 - What is model sharding, and when would you use it?
 - How do you implement request queuing and priority scheduling for AI services?
 - What are the cost trade-offs between self-hosted and API-based AI inference?
+  - Answer: [Self-Hosted LLM vs API: When Does Self-Hosting Become Cheaper?](https://outcomeschool.com/blog/self-hosted-llm-vs-api)
 - How do you handle cold start latency for serverless AI deployments?
 - How do you implement model caching to reduce redundant computations?
   - Answer: [How does Prompt Caching work?](https://outcomeschool.com/blog/how-does-prompt-caching-work)
@@ -1106,7 +1107,7 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
 - How do you measure the ROI of an AI feature?
 - How do you handle hallucinations when they occur in a production AI system?
 - How do you decide between using an LLM API vs self-hosting an open-source model?
-  - Answer: [Open-Source LLM vs Closed LLM](https://outcomeschool.com/blog/open-source-llm-vs-closed-llm)
+  - Answer: [Open-Source LLM vs Closed LLM](https://outcomeschool.com/blog/open-source-llm-vs-closed-llm) and [Self-Hosted LLM vs API: When Does Self-Hosting Become Cheaper?](https://outcomeschool.com/blog/self-hosted-llm-vs-api)
 - How do you manage stakeholder expectations for AI projects?
 - Describe your approach to debugging a poor-performing RAG system.
 - How do you stay current with the rapidly evolving AI landscape?
