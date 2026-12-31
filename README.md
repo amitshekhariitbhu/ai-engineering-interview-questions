@@ -359,6 +359,7 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
 - Your RAG system fails on domain-specific jargon. How do you fix it?
   - Answer: [How does Hybrid Search work?](https://outcomeschool.com/blog/how-does-hybrid-search-work)
 - Your text-only RAG system now needs to handle images and tables. How do you extend it?
+  - Answer: [What is Multimodal RAG and How Does It Work?](https://outcomeschool.com/blog/multimodal-rag)
 - Your RAG knowledge base gets updated frequently and needs versioning. How do you manage it?
 - Your RAG system fails on multi-hop questions that require combining multiple facts. How do you fix it?
   - Answer: [Agentic RAG](https://outcomeschool.com/blog/agentic-rag) and [GraphRAG](https://outcomeschool.com/blog/graphrag)
@@ -954,6 +955,7 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
 - What drives the cost per minute of a voice agent, and how do you reduce it?
   - Answer: [What drives the cost per minute of a voice AI agent?](https://outcomeschool.com/blog/voice-agent-cost-per-minute)
 - What is multi-modal RAG, and how does it differ from text-only RAG?
+  - Answer: [What is Multimodal RAG and How Does It Work?](https://outcomeschool.com/blog/multimodal-rag)
 - How do you build a system that processes both images and text?
   - Answer: [Multimodal AI](https://outcomeschool.com/blog/multimodal-ai)
 - What are multi-modal embeddings, and how are they used for cross-modal search?
