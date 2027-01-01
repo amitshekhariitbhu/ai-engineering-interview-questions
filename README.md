@@ -788,7 +788,7 @@ Learn about the LLM, RAG, MCP, Agent, Fine-tuning & Quantization: [AI Engineerin
 - How do you evaluate the quality of AI agents?
   - Answer: [AI Agent Evaluation](https://outcomeschool.com/blog/ai-agent-evaluation)
 - How would you evaluate an autonomous coding agent? Why can SWE-bench pass rates be misleading?
-  - Answer: [AI Agent Evaluation](https://outcomeschool.com/blog/ai-agent-evaluation)
+  - Answer: [AI Agent Evaluation](https://outcomeschool.com/blog/ai-agent-evaluation) and [What is SWE-bench and How Does It Work?](https://outcomeschool.com/blog/swe-bench)
 - What is the difference between offline and online evaluation for AI systems?
 - How do you measure factual consistency in LLM outputs?
 - How do you evaluate multi-turn conversation quality?
